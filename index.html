@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZALOGIN — Chạy nhiều tài khoản Zalo trên macOS</title>
+  <meta name="description" content="Tải ứng dụng ZALOGIN cho macOS. Quản lý và chạy nhiều tài khoản Zalo độc lập trên cùng một máy Mac dễ dàng.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+    }
+    .hero-gradient {
+      background: radial-gradient(circle at 50% 0%, rgba(0, 104, 255, 0.15) 0%, rgba(240, 246, 255, 0) 70%);
+    }
+  </style>
+</head>
+<body class="bg-[#F8FAFC] text-slate-800 min-h-screen flex flex-col justify-between selection:bg-[#0068FF] selection:text-white">
+
+  <div class="hero-gradient relative overflow-hidden">
+    <!-- Background Decor -->
+    <div class="absolute top-[-100px] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-gradient-to-tr from-[#0068FF]/20 to-[#3D8BFF]/20 rounded-full blur-3xl pointer-events-none"></div>
+
+    <!-- Header / Navbar -->
+    <header class="max-w-6xl mx-auto px-6 py-6 flex items-center justify-between relative z-10">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#0068FF] to-[#3D8BFF] flex items-center justify-center text-white font-bold text-xl shadow-lg shadow-[#0068FF]/25">
+          Z
+        </div>
+        <span class="font-extrabold text-xl tracking-tight text-slate-900">ZALOGIN</span>
+      </div>
+      <a href="https://github.com/tamnhhe/zalogin" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-4 py-2 rounded-full glass-panel hover:bg-white text-slate-700 font-semibold text-sm transition-all shadow-sm border border-slate-200/60">
+        <i data-lucide="github" class="w-4 h-4"></i>
+        <span>GitHub Source</span>
+      </a>
+    </header>
+
+    <!-- Main Hero Section -->
+    <main class="max-w-4xl mx-auto px-6 pt-12 pb-20 text-center relative z-10">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0068FF]/10 text-[#0068FF] text-xs font-bold tracking-wide uppercase mb-6">
+        <span class="w-2 h-2 rounded-full bg-[#0068FF] animate-pulse"></span>
+        Bản chính thức cho macOS (Apple Silicon & Intel)
+      </div>
+
+      <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 tracking-tight leading-[1.15] mb-6">
+        Chạy nhiều tài khoản <span class="bg-clip-text text-transparent bg-gradient-to-r from-[#0068FF] to-[#00C6FF]">Zalo cùng lúc</span> trên Mac
+      </h1>
+
+      <p class="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-10 font-medium leading-relaxed">
+        Quản lý nhiều nick Zalo công việc & cá nhân hoàn toàn độc lập, mượt mà trên giao diện macOS sang trọng.
+      </p>
+
+      <!-- Primary Download Button -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
+        <a href="https://github.com/tamnhhe/zalogin-releases/releases/download/v1.0.0/Zalogin.dmg" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-gradient-to-r from-[#0068FF] to-[#0050D0] text-white font-bold text-lg shadow-xl shadow-[#0068FF]/30 hover:scale-[1.02] active:scale-[0.98] transition-all group">
+          <i data-lucide="download" class="w-6 h-6 group-hover:translate-y-0.5 transition-transform"></i>
+          <span>Tải xuống ZALOGIN cho Mac (.dmg)</span>
+        </a>
+      </div>
+
+      <!-- Feature Cards Grid -->
+      <div class="grid md:grid-cols-3 gap-6 text-left mt-8">
+        <div class="glass-panel p-6 rounded-3xl shadow-sm border border-slate-200/50 hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-blue-50 text-[#0068FF] flex items-center justify-center mb-4">
+            <i data-lucide="layers" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Đa tài khoản độc lập</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Mỗi tài khoản có bộ lưu trữ dữ liệu tin nhắn và cấu hình riêng biệt, chuyển đổi chỉ với 1 click.</p>
+        </div>
+
+        <div class="glass-panel p-6 rounded-3xl shadow-sm border border-slate-200/50 hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
+            <i data-lucide="shield-check" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Sao lưu & Khôi phục</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Xuất file nén dự phòng có mã hóa mật khẩu để sao lưu lên Google Drive hoặc iCloud an toàn.</p>
+        </div>
+
+        <div class="glass-panel p-6 rounded-3xl shadow-sm border border-slate-200/50 hover:shadow-md transition-shadow">
+          <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-4">
+            <i data-lucide="sparkles" class="w-6 h-6"></i>
+          </div>
+          <h3 class="font-bold text-lg text-slate-900 mb-2">Giao diện macOS Native</h3>
+          <p class="text-slate-600 text-sm leading-relaxed">Hỗ trợ Menu Bar tiện lợi, giao diện hiện đại tràn viền tương thích tối đa với macOS.</p>
+        </div>
+      </div>
+
+      <!-- Installation Guide -->
+      <div class="mt-16 text-left glass-panel p-8 rounded-3xl border border-slate-200/60 shadow-sm">
+        <h2 class="text-xl font-bold text-slate-900 mb-6 flex items-center gap-2">
+          <i data-lucide="help-circle" class="w-5 h-5 text-[#0068FF]"></i>
+          <span>Hướng dẫn cài đặt nhanh</span>
+        </h2>
+        <ol class="space-y-4 text-slate-700 text-sm font-medium">
+          <li class="flex items-start gap-3">
+            <span class="w-6 h-6 rounded-full bg-[#0068FF] text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">1</span>
+            <div>Tải file đĩa cài đặt <code class="bg-slate-100 text-[#0068FF] px-2 py-0.5 rounded border border-slate-200">Zalogin.dmg</code> bằng nút tải ở trên.</div>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="w-6 h-6 rounded-full bg-[#0068FF] text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">2</span>
+            <div>Mở file <code class="bg-slate-100 text-slate-800 px-2 py-0.5 rounded border border-slate-200">Zalogin.dmg</code> vừa tải về, kéo biểu tượng <strong>ZALOGIN</strong> thả vào thư mục <strong>Applications</strong>.</div>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="w-6 h-6 rounded-full bg-[#0068FF] text-white flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">3</span>
+            <div>Mở ứng dụng ZALOGIN từ Launchpad / Finder và bắt đầu sử dụng!</div>
+          </li>
+        </ol>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 bg-white py-8 text-center text-slate-500 text-sm font-medium">
+    <p>Phát triển bởi <strong>Huy Tâm</strong> (tamnhhe) • MIT License</p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
